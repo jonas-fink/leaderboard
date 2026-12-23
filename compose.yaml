@@ -1,6 +1,6 @@
 services:
     leaderboard:
-        # Wird von GitHub Actions gebaut (.github/workflows/deploy.yml) und hier nur gepullt.
+        # Wird von GitHub Actions gebaut (.github/workflows/build.yml) und hier nur gepullt.
         # Lokal ohne Registry bauen: docker build -t ghcr.io/jonas-fink/leaderboard:latest .
         image: ghcr.io/jonas-fink/leaderboard:latest
         restart: unless-stopped
