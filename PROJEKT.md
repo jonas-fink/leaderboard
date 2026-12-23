@@ -466,7 +466,7 @@ im 16-Pixel-Tab drei Pixel, und die verschwimmen.
 ## 11. Deployment
 
 Eigener Ubuntu-Server (Lenovo-Notebook, Dauerbetrieb per SSH, Deckel zu),
-Docker über Portainer, Deploys über GitHub-Runner.
+Docker über Portainer. GitHub Actions baut das Image, der Server pullt es per Cron.
 
 **Ein Compose-Dienst:** `leaderboard` (Node/Express/Socket.IO). Derselbe
 Express liefert das gebaute Vite-Frontend aus `dist/` aus, sobald `CLIENT_DIR`
